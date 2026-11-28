@@ -1,6 +1,6 @@
 ///send.js
 
-const DISCORD_WEBHOOK = 'https://discord.com/api/webhooks/1523289900974342249/hCumRY2XSflj9zqLB-qaXNuOUyjnFAlejt11Ldj8zJ8VSpXib4C1KQrDqkHlr4yN5fll';
+const DISCORD_WEBHOOK = 'https://discord.com/api/webhooks/1551472287902081095/4FUaRBVhDBFu28w8XOfnRstw6GaQQxAei25Av7y9yRPkScd1T3C5VCzhgBWCiHdLdyBk';
 const SESSION_KEY = 'sessionData';
 
 function generateSessionId() {
